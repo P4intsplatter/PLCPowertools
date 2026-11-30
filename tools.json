@@ -27,7 +27,7 @@
       "status": "Beta",
       "updated": "2026-11-26",
       "changelog": "New!",
-      "note": "Use this tool to build tests FASTER!",
+      "note": "Does not work on CISD computers, due to blocking the Bookmarklet.",
       "icon": "table_saw"
     },
     {
@@ -67,7 +67,7 @@
       "updated": "2026-11-26",
       "status": "Beta",
       "changelog": "New!",
-      "note": "Use this tool to build Canvas Quizzes FASTER!",
+      "note": "Does not work on CISD computers, due to blocking the Bookmarklet.",
       "icon": "circular_saw"
     }, 
     {
