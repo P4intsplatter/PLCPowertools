@@ -72,15 +72,15 @@
     }, 
     {
       "id": "accommodation-tracker",
-      "toolbox": "booktools",
+      "toolbox": "teacher",
       "title": "Accommodation Report Builder",
-      "description": "Quickly reads eSPED/504 PDFs. Requires you to be logged into Frontline, and use a temporary bookmarklet.",
+      "description": "Quickly reads eSPED/504 PDFs. NOTE: Bookmarklet currently blocked by IT for security, use a personal device for full tool.",
       "category": "Student Support",
       "file": "tools/accommodation-tracker.html",
       "version": "1.0",
       "updated": "2026-11-22",
       "changelog": "Note: currently blocked on CISD computers. Use on personal devices. ",
-      "note": "Use this tool to easily find testing accommodations.",
+      "note": "Use this tool to easily find testing accommodations, and generate Test Day support sheets for teachers.",
       "icon": "level"
     },
     {
