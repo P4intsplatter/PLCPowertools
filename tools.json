@@ -18,7 +18,7 @@
     },
     {
       "id": "question-filler",
-      "toolbox": "plc",
+      "toolbox": "Bookmarklet Tools",
       "title": "Eduphoria Question Filler",
       "description": "Quickly fills an Eduphoria Multiple Choice (or multiple answer) test question with a single copy/paste.",
       "category": "Content Creation",
@@ -59,7 +59,7 @@
     {
       "id": "canvas-filler",
       "toolbox": "teacher",
-      "title": "Canvas Question Filler",
+      "title": "Bookmarklet Tools",
       "description": "Quickly fills Canvas New Quiz questions with a single bulk copy/paste.",
       "category": "Content Creation",
       "file": "tools/canvas-filler.html",
@@ -72,7 +72,7 @@
     }, 
     {
       "id": "accommodation-tracker",
-      "toolbox": "teacher",
+      "toolbox": "Bookmarklet Tools",
       "title": "Accommodation Report Builder",
       "description": "Quickly reads eSPED/504 PDFs. Requires you to be logged into Frontline, and use a temporary bookmarklet.",
       "category": "Student Support",
