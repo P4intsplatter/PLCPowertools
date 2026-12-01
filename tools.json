@@ -27,7 +27,7 @@
       "status": "Beta",
       "updated": "2026-11-26",
       "changelog": "New!",
-      "note": "Does not work on CISD computers, due to blocking the Bookmarklet.",
+      "note": "Note: currently blocked on CISD computers. Use on personal devices.",
       "icon": "table_saw"
     },
     {
@@ -67,7 +67,7 @@
       "updated": "2026-11-26",
       "status": "Beta",
       "changelog": "New!",
-      "note": "Does not work on CISD computers, due to blocking the Bookmarklet.",
+      "note": "Note: currently blocked on CISD computers. Use on personal devices.",
       "icon": "circular_saw"
     }, 
     {
@@ -79,7 +79,7 @@
       "file": "tools/accommodation-tracker.html",
       "version": "1.0",
       "updated": "2026-11-22",
-      "changelog": "Now works fully offline (PDF reader built in). ",
+      "changelog": "Note: currently blocked on CISD computers. Use on personal devices. ",
       "note": "Use this tool to easily find testing accommodations.",
       "icon": "level"
     },
